@@ -1,23 +1,28 @@
-# About DevsAround
-A pioneering Bangladeshi tech company specializing in AI-centric development to deliver innovative, scalable, and user-focused solutions. We empower businesses globally while creating local opportunities, driving growth, and embracing the future of technology.
+# DevsAround
 
-# Our Mission
-To harness the power of AI-centric development, providing innovative, scalable, and user-centered tech solutions that drive profitability and future-readiness for businesses worldwide while creating opportunities for local talent.
+An AI-first software studio from Bangladesh. We build web, mobile and e-commerce software for founders and teams, and we run products of our own.
 
-# Our Vision
-To be a pioneering Bangladeshi tech company that leverages artificial intelligence to transform industries, empower local talent, and contribute to global technological advancement while setting new standards for innovation and excellence.
+**Website:** [devsaround.com](https://www.devsaround.com) · **Email:** info@devsaround.com
 
-# Why Brands Choose DevsAround
-- ✅ 10+ Years of Experience
-- ✅ 200+ Projects Delivered
-- ✅ 98% Client Satisfaction
-- ✅ Global Clients, Local Talent
+## What we build
 
-# 💬 Client Testimonial
-"DevsAround transformed our business with their AI-powered solution. Their technical expertise and commitment to our vision exceeded expectations. The final product was delivered on time and significantly improved our operational efficiency."
+- Web apps and sites: Next.js, React, Tailwind CSS
+- Mobile apps: React Native
+- E-commerce: Shopify, WooCommerce and headless stores
+- CMS setups: Strapi and Sanity
+- UI/UX design, prototyped before code
 
-— Mats Ribaucourt, Founder, Benelux Software International
+We use AI to draft, test and review faster. People own every decision and every line that ships.
 
-# 📞 Contact Us
-- 🌐 Website: www.devsaround.com
-- 📧 Email: info@devsaround.com
+## Products we run
+
+| Product | What it is | Status |
+| --- | --- | --- |
+| Swadipay | Automatic PromptPay payment confirmation for WooCommerce and Shopify stores in Thailand | Beta |
+| Devy AI | Free, open-source, local-first alt text for WordPress. The model runs in your browser, so there is no API key | In development |
+
+## Work with us
+
+- Founders: [book a call](https://www.devsaround.com/contact)
+- Teams: [request a proposal](https://www.devsaround.com/contact)
+- Client work: [devsaround.com/work](https://www.devsaround.com/work)
