@@ -2,6 +2,8 @@
 
 An AI-first software studio from Bangladesh. We build web, mobile and e-commerce software for founders and teams, and we run products of our own.
 
+Founded in December 2024 by [Tahmid Rafi](https://tahmid.space) and [Anik Sarker](https://aniksarker.bd), each with 5+ years of building software. Our goal: an AI-first company for Bangladesh, building AI products for Bangladesh and the world.
+
 **Website:** [devsaround.com](https://www.devsaround.com) · **Email:** info@devsaround.com
 
 ## What we build
